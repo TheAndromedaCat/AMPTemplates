@@ -1,0 +1,8 @@
+[
+    {
+        "ConfigFile": "settings.yml",
+        "ConfigType": "auto",
+        "AutoMap": false,
+        "Importable": true
+    }
+]

@@ -29,6 +29,7 @@ galaxy:
   computer_civilizations: {{computer_civilizations}}
 map:
   enabled: {{map_enabled}}
+  public: {{map_public}}
 relay:
   public: {{relay_public}}
   connections_per_ip: {{relay_connections_per_ip}}
